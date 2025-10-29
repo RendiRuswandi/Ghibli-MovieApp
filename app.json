@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "expo": {
     "name": "ghibli-app-expo",
     "slug": "ghibli-app-expo",
@@ -52,4 +53,8 @@
       }
     }
   }
+=======
+  "name": "FirstProject",
+  "displayName": "FirstProject"
+>>>>>>> e6b6a10e3345fb6e4ef22cb3cec0bfa256d2577b
 }
